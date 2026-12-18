@@ -8,6 +8,13 @@
   status = 200
   force = true
 
+# Google Play Data safety: crawlable account-deletion page (not hash-router SPA)
+[[redirects]]
+  from = "/legal/delete-account"
+  to = "/legal/delete-account/index.html"
+  status = 200
+  force = true
+
 [[redirects]]
   from = "/*"
   to = "/index.html"
